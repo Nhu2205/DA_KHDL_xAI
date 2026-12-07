@@ -1,0 +1,13 @@
+# Recommended: Python 3.10 or 3.11
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+tensorflow
+gensim
+lime
+more-itertools
+jupyterlab
+ipykernel

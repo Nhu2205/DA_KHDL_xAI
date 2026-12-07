@@ -1,0 +1,50 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+*.pyc
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Generated outputs / figures
+outputs/
+results/
+logs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Model checkpoints and generated artifacts
+*.keras
+*.h5
+*.weights.h5
+*.pkl
+*.pickle
+*.model
+
+# Large/raw/processed datasets (uncomment if you want Git to ignore data)
+data/data_cosmetics_raw/processed/data.csv
+# data/data_cosmetics_raw/*
+# !data/**/README.md
+
+# Environment / secrets
+.env
+.env.*

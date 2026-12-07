@@ -1,0 +1,16 @@
+{
+  "SEED": 42,
+  "K_BASKETS": 5,
+  "EMBED_DIM": 32,
+  "num_of_items": 4810,
+  "TRAIN_END": "2020-01-15 00:00:00+00:00",
+  "VAL_END": "2020-02-01 00:00:00+00:00",
+  "HASH_FILE_PATH": "./data_cosmetics/hash_table.csv",
+  "WEIGHTS_PATH": "./data_cosmetics/lstm_basket.keras",
+  "ITEM2VEC_PATH": "./data_cosmetics/item2vec.model",
+  "EMBEDDINGS_PATH": "./data_cosmetics/item_embeddings.npy",
+  "BASKETS_PATH": "./data_cosmetics/baskets.pkl",
+  "TEST_META_PATH": "./data_cosmetics/test_meta.pkl",
+  "PRODUCT_INFO_PATH": "./data_cosmetics/product_info.csv",
+  "LIME_BACKGROUND_DATA_PATH": "./data_cosmetics/X_train_for_lime.npy"
+}
