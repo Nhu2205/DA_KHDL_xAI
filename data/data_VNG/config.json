@@ -1,10 +1,11 @@
 {
+  "SEED": 42,
   "N_TIMESTEPS": 10,
   "N_FEATURES": 20,
   "num_of_items": 57,
-  "HASH_FILE_PATH": "./data/hash_table.csv",
-  "NEW_DATA_PATH": "./data/UserMoreThan200Trans.csv",
-  "WEIGHTS_PATH": "./data/mlp_v3.keras",
-  "ITEM2VEC_PATH": "./data/item2vec.model",
-  "LIME_BACKGROUND_DATA_PATH": "./data/X_train_for_lime.npy"
+  "HASH_FILE_PATH": "d:\\DA (git)\\data\\data_VNG\\hash_table.csv",
+  "NEW_DATA_PATH": "d:\\DA (git)\\data\\data_VNG\\UserMoreThan200Trans.csv",
+  "WEIGHTS_PATH": "d:\\DA (git)\\data\\data_VNG\\mlp_v3.keras",
+  "ITEM2VEC_PATH": "d:\\DA (git)\\data\\data_VNG\\item2vec.model",
+  "LIME_BACKGROUND_DATA_PATH": "d:\\DA (git)\\data\\data_VNG\\X_train_for_lime.npy"
 }
